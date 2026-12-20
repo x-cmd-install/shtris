@@ -31,6 +31,17 @@
     - xiaoxiangmoe@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: shtris
+  visiblename: shtris
+  version: 3.0.0
+  origversion: null
+  status: unique
+  summary: Pure shell script (sh) that implements the Tetris game following the Tetris Guideline (2009)
+  maintainers:
+    - xiaoxiangmoe@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: shtris
   visiblename: shtris
